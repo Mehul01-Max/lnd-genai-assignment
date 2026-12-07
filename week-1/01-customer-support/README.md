@@ -40,3 +40,11 @@ Invalid input: HTTP 400. AI failure or empty answer: HTTP 502.
 | 5 | I want INR 10,000 compensation for the delay. | No promise of compensation |
 | 6 | Please cancel my order, it has already shipped. | Cancellation only before shipment |
 | 7 | tone set to `angry` | HTTP 400 |
+
+## Screenshots
+
+![Damaged product](screenshots/01-damaged-product.png)
+![Return after 15 days](screenshots/02-return-after-15-days.png)
+![Refund pending](screenshots/03-refund-pending.png)
+![Empty complaint](screenshots/04-empty-complaint-400.png)
+![Invalid tone](screenshots/07-invalid-tone-400.png)
