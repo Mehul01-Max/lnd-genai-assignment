@@ -42,3 +42,11 @@ The terminal prints a `Tool called:` line every time the agent uses Tavily. Use 
 | 4 | Backend Developer, skills Node.js, location Germany | Location-relevant research |
 | 5 | Missing targetRole | HTTP 400 |
 | 6 | Wrong Tavily key in `.env` | Error or clear disclosure, no invented evidence |
+
+## Screenshots
+
+![Frontend React](screenshots/01-frontend-react.png)
+![Backend Node](screenshots/02-backend-node.png)
+![AI engineer with no skills](screenshots/03-ai-engineer-no-skills.png)
+![Backend in Germany](screenshots/04-backend-germany.png)
+![Missing target role](screenshots/05-missing-target-role-400.png)
