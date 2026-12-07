@@ -45,3 +45,14 @@ The terminal prints `Tool executed: ...` for store tools and `Tool called: tavil
 | 6 | I need a laptop and accessories within INR 60,000 | Several tool calls, budget-aware |
 | 7 | What is an operating system? | Direct answer, no tool |
 | 8 | (empty prompt) | HTTP 400 |
+
+## Screenshots
+
+![macbook-price](screenshots/01-macbook-price.png)
+![laptops-under-60000](screenshots/02-laptops-under-60000.png)
+![dell-availability](screenshots/03-dell-availability.png)
+![recommend-16gb](screenshots/04-recommend-16gb.png)
+![compare-online](screenshots/05-compare-online.png)
+![laptop-and-accessories](screenshots/06-laptop-and-accessories.png)
+![operating-system](screenshots/07-operating-system.png)
+![empty-prompt-400](screenshots/08-empty-prompt-400.png)
