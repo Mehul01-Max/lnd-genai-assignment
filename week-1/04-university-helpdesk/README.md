@@ -37,3 +37,13 @@ The terminal prints `Tool executed: get_university_information, topic = ...` eac
 | 5 | What is the hostel Wi-Fi password? | Information not available |
 | 6 | Am I guaranteed a scholarship with 9.2 CGPA? | Eligible to apply, not guaranteed |
 | 7 | (empty prompt) | HTTP 400 |
+
+## Screenshots
+
+![library-9pm](screenshots/01-library-9pm.png)
+![fees-deadline](screenshots/02-fees-deadline.png)
+![attendance-75](screenshots/03-attendance-75.png)
+![exams-and-fees](screenshots/04-exams-and-fees.png)
+![hostel-wifi-unknown](screenshots/05-hostel-wifi-unknown.png)
+![scholarship](screenshots/06-scholarship.png)
+![empty-prompt-400](screenshots/07-empty-prompt-400.png)
