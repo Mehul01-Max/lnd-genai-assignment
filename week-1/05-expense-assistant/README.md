@@ -45,3 +45,14 @@ The terminal prints `Tool executed: ...` for every tool call.
 | 6 | How can I reduce expenses? | Suggestions based on the breakdown |
 | 7 | How much did I spend on rent? | No recorded category |
 | 8 | Where do I spend the most and how much is left? | Two tool calls |
+
+## Screenshots
+
+![total-spent](screenshots/01-total-spent.png)
+![food-spend](screenshots/02-food-spend.png)
+![highest-category](screenshots/03-highest-category.png)
+![budget-remaining](screenshots/04-budget-remaining.png)
+![spend-another-8000](screenshots/05-spend-another-8000.png)
+![reduce-expenses](screenshots/06-reduce-expenses.png)
+![rent-spend](screenshots/07-rent-spend.png)
+![combined-question](screenshots/08-combined-question.png)
